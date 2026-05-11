@@ -32,13 +32,13 @@ export default function Squad() {
                   <h3 className="font-display text-3xl uppercase mb-8 text-white border-b border-white/10 pb-4">Waveware Team</h3>
                   <div className="grid gap-6">
                     {[
-                      { name: "Eric Shimpeno", username: null, role: "the Mentor" },
+                      { name: "Eric Shimpeno", username: null, role: "The Mentor" },
                       { name: "Sean Triebenbacher", username: "RoomySkt1", role: "Lead Programmer" },
                       { name: "Max Disanto", username: "______", role: "Gameplay Engineer" },
-                      { name: "David Greco", username: "________", role: "Level/ UI designer" },
+                      { name: "David Greco", username: "________", role: "Level/UI designer" },
                       { name: "Charlie Ranieri", username: "_________", role: "Lead Level Designer" },
                       { name: "Joshua Rick", username: "JoshSpeedy07", role: "World/Character Design" },
-                      { name: "Jack Gress", username: "eDark", role: "QA Lead/ Character Design" },
+                      { name: "Jack Gress", username: "eDark", role: "QA Lead/Character Design" },
                       { name: "Grant Lewis", username: "________", role: "Lead Modeler" },
                       { name: "Nate Weir", username: "Yamatoman", role: "Sound Designer" },
                       { name: "Mac Morrow", username: "Mackeypoo", role: "Narrative Writer/_____" },
