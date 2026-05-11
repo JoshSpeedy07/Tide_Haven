@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Anton&family=JetBrains+Mono:wght@400;700&family=Caveat:wght@700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Anton", sans-serif;
+  --font-heading: "Caveat", cursive;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-brand-primary: #60a5fa; /* Light Blue (blue-400) */
+  --color-brand-secondary: #fcd34d; /* Strategic Gold (amber-300) */
+  --color-brand-dark: #000000; /* Pure Black */
+}
+
+@layer base {
+  body {
+    @apply bg-brand-dark text-white font-sans antialiased selection:bg-brand-primary selection:text-brand-dark overflow-x-hidden;
+  }
+}
+
+@layer utilities {
+  .text-outline {
+    -webkit-text-stroke: 1px var(--color-brand-primary);
+    color: transparent;
+  }
+  
+  .gaming-shadow {
+    text-shadow: 0 0 20px rgba(0, 242, 255, 0.3);
+  }
+}
